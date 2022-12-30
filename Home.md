@@ -1,3 +1,9 @@
+
+***
 Welcome to the publishing-wiki wiki!
 
-`js console.log("Hello World");`
+
+Code snippet add four characters before text
+***
+    js console.log("Hello World");
+    js console.log("Goodbye World");
